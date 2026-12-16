@@ -1,0 +1,29 @@
+GEOMETRY INTELLIGENT TUTORING SYSTEM - WHAT EACH FILE CONTAINS
+==============================================================
+
+This GitHub repository contains:
+  1. geometry.owl  - the ontology built in Protege
+  2. ITS.zip       - the complete Python project
+
+Files inside ITS.zip
+--------------------
+ontology/geometry.owl          The Protege ontology: shapes, formulas, prerequisites,
+                               questions, hints and difficulty levels.
+app/main.py                    The user interface (Streamlit): Learn, Progress and
+                               Ontology Explorer tabs.
+app/ontology_loader.py         Connects the user interface to the ontology: loads
+                               geometry.owl with Owlready2 and reads its content.
+app/search_algorithm.py        Search algorithm: Breadth-First Search over the
+                               ontology's prerequisite links to find the learning path.
+app/tutor_logic.py             Tutoring logic: learner mastery model, adaptive
+                               difficulty, hints, misconception rules and points.
+check_ontology.py              Checks that the ontology has everything the app needs.
+tests/                         Automated tests (pytest) for the ontology, the search
+                               algorithm and the tutoring logic.
+requirements.txt               Python libraries needed to run the system.
+README.md                      How to install, run and test the system.
+
+How to run
+----------
+  pip install -r requirements.txt
+  streamlit run app/main.py
