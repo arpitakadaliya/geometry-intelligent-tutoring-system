@@ -1,0 +1,574 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.example.org/geometry-its/"
+     xml:base="http://www.example.org/geometry-its/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:geometry-its="http://www.example.org/geometry-its#">
+    <owl:Ontology rdf:about="http://www.example.org/geometry-its"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.org/geometry-its#aboutShape -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/geometry-its#aboutShape">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <rdfs:range rdf:resource="http://www.example.org/geometry-its#Shape"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasAttempted -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/geometry-its#hasAttempted">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Student"/>
+        <rdfs:range rdf:resource="http://www.example.org/geometry-its#Question"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasDifficulty -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/geometry-its#hasDifficulty">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <rdfs:range rdf:resource="http://www.example.org/geometry-its#DifficultyLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasFormula -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/geometry-its#hasFormula">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <rdfs:range rdf:resource="http://www.example.org/geometry-its#Formula"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasHint -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/geometry-its#hasHint">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <rdfs:range rdf:resource="http://www.example.org/geometry-its#Hint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasMastered -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/geometry-its#hasMastered">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Student"/>
+        <rdfs:range rdf:resource="http://www.example.org/geometry-its#Shape"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#requiresPrerequisite -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/geometry-its#requiresPrerequisite">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <rdfs:range rdf:resource="http://www.example.org/geometry-its#Shape"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#topObjectProperty -->
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.org/geometry-its#correctAnswer -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#correctAnswer">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#difficultyValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#difficultyValue">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#explanationText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#explanationText">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#formulaText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#formulaText">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Formula"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasBase -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#hasBase">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasHeight -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#hasHeight">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasLength -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#hasLength">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasSide -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#hasSide">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hasWidth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#hasWidth">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#hintText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#hintText">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#masteryScore -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#masteryScore">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.example.org/geometry-its#questionText -->
+
+    <owl:DatatypeProperty rdf:about="http://www.example.org/geometry-its#questionText">
+        <rdfs:domain rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.org/geometry-its#AdvancedQuestion -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#AdvancedQuestion">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/geometry-its#Question"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/geometry-its#hasDifficulty"/>
+                        <owl:hasValue rdf:resource="http://www.example.org/geometry-its#Hard"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Question"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Circle -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Circle">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Shape"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Concept -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Concept"/>
+    
+
+
+    <!-- http://www.example.org/geometry-its#DifficultyLevel -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#DifficultyLevel"/>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Formula -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Formula">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Hint -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Hint"/>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Misconception -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Misconception"/>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Question -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Question">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.example.org/geometry-its#aboutShape"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.example.org/geometry-its#Shape"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Rectangle -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Rectangle">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Shape"/>
+        <owl:disjointWith rdf:resource="http://www.example.org/geometry-its#Triangle"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Shape -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Shape"/>
+    
+
+
+    <!-- http://www.example.org/geometry-its#ShapeProperty -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#ShapeProperty">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Square -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Square">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Rectangle"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Student -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Student"/>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Triangle -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#Triangle">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Shape"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/geometry-its#TriangleAreaFormula -->
+
+    <owl:Class rdf:about="http://www.example.org/geometry-its#TriangleAreaFormula">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/geometry-its#Formula"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.org/geometry-its#Easy -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Easy">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#DifficultyLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Hard -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hard">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#DifficultyLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Hint_Tri_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Tri_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:explanationText>Divide the result by two to find the triangle&apos;s area.</geometry-its:explanationText>
+        <geometry-its:hintText>Multiply the base by the height first.</geometry-its:hintText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/geometry-its#Medium -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Medium">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#DifficultyLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+        <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Rect_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Multiply length by width.</geometry-its:hintText>
+        <geometry-its:explanationText>Area = length × width = 5 × 3 = 15.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Rect_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Rectangle_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Easy"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Rect_01"/>
+        <geometry-its:questionText>A rectangle is 5 cm long and 3 cm wide. What is its area (cm²)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">15</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Rect_02">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Multiply length by width.</geometry-its:hintText>
+        <geometry-its:explanationText>Area = 12 × 7.5 = 90.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Rect_02">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Rectangle_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Medium"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Rect_02"/>
+        <geometry-its:questionText>A rectangle is 12 m long and 7.5 m wide. What is its area (m²)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">90</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Rect_03">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Rearrange area = length × width to find the length.</geometry-its:hintText>
+        <geometry-its:explanationText>Length = area ÷ width = 84 ÷ 6 = 14.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Rect_03">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Rectangle_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Hard"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Rect_03"/>
+        <geometry-its:questionText>A rectangle has area 84 cm² and width 6 cm. What is its length (cm)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">14</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Sq_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Multiply the side by itself.</geometry-its:hintText>
+        <geometry-its:explanationText>Area = side × side = 4 × 4 = 16.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Sq_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Square_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Easy"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Sq_01"/>
+        <geometry-its:questionText>A square has side 4 cm. What is its area (cm²)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">16</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Sq_02">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Multiply the side by itself.</geometry-its:hintText>
+        <geometry-its:explanationText>Area = 9 × 9 = 81.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Sq_02">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Square_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Medium"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Sq_02"/>
+        <geometry-its:questionText>A square has side 9 m. What is its area (m²)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">81</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Sq_03">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Which number multiplied by itself gives 144?</geometry-its:hintText>
+        <geometry-its:explanationText>Side = √144 = 12.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Sq_03">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Square_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Hard"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Sq_03"/>
+        <geometry-its:questionText>A square has area 144 cm². What is its side length (cm)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">12</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Tri_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Multiply the base by the height first.</geometry-its:hintText>
+        <geometry-its:explanationText>Divide the result by two: ½ × 6 × 4 = 12.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Tri_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Triangle_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Easy"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Tri_01"/>
+        <geometry-its:questionText>A triangle has base 6 cm and height 4 cm. What is its area (cm²)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">12</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Tri_02">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Multiply base by height, then halve it.</geometry-its:hintText>
+        <geometry-its:explanationText>Area = ½ × 10 × 7 = 35.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Tri_02">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Triangle_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Medium"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Tri_02"/>
+        <geometry-its:questionText>A triangle has base 10 m and height 7 m. What is its area (m²)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">35</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Hint_Tri_03">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Hint"/>
+        <geometry-its:hintText>Area = ½ × base × height; rearrange for the height.</geometry-its:hintText>
+        <geometry-its:explanationText>Height = 2 × area ÷ base = 60 ÷ 12 = 5.</geometry-its:explanationText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Q_Tri_03">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Question"/>
+        <geometry-its:aboutShape rdf:resource="http://www.example.org/geometry-its#Triangle_01"/>
+        <geometry-its:hasDifficulty rdf:resource="http://www.example.org/geometry-its#Hard"/>
+        <geometry-its:hasHint rdf:resource="http://www.example.org/geometry-its#Hint_Tri_03"/>
+        <geometry-its:questionText>A triangle has area 30 cm² and base 12 cm. What is its height (cm)?</geometry-its:questionText>
+        <geometry-its:correctAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#double">5</geometry-its:correctAnswer>
+        <geometry-its:difficultyValue rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3</geometry-its:difficultyValue>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Rectangle_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Rectangle"/>
+        <geometry-its:hasFormula rdf:resource="http://www.example.org/geometry-its#RectangleAreaFormula_01"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Square_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Square"/>
+        <geometry-its:hasFormula rdf:resource="http://www.example.org/geometry-its#SquareAreaFormula_01"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Triangle_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Triangle"/>
+        <geometry-its:requiresPrerequisite rdf:resource="http://www.example.org/geometry-its#Rectangle_01"/>
+        <geometry-its:hasFormula rdf:resource="http://www.example.org/geometry-its#TriangleAreaFormula_01"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#Circle_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Circle"/>
+        <geometry-its:hasFormula rdf:resource="http://www.example.org/geometry-its#CircleAreaFormula_01"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#RectangleAreaFormula_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Formula"/>
+        <geometry-its:formulaText>length × width</geometry-its:formulaText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#SquareAreaFormula_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Formula"/>
+        <geometry-its:formulaText>side × side</geometry-its:formulaText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#TriangleAreaFormula_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Formula"/>
+        <geometry-its:formulaText>½ × base × height</geometry-its:formulaText>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.example.org/geometry-its#CircleAreaFormula_01">
+        <rdf:type rdf:resource="http://www.example.org/geometry-its#Formula"/>
+        <geometry-its:formulaText>π × radius²</geometry-its:formulaText>
+    </owl:NamedIndividual>
+    
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.example.org/geometry-its#Question"/>
+            <rdf:Description rdf:about="http://www.example.org/geometry-its#Shape"/>
+            <rdf:Description rdf:about="http://www.example.org/geometry-its#Student"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
